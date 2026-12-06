@@ -1,0 +1,9 @@
+#logo a{font-family:Georgia,serif!important;font-weight:800!important;color:#9d182e!important;font-size:36px!important;letter-spacing:-1px}
+.header-main{border-bottom:3px solid #9d182e}
+.home .page-wrapper{padding-top:0}
+.home .section{padding-top:12px!important}
+.home h2,.home h3,.home h4,.home h2 a,.home h4 a{color:#222!important}
+.home a:hover{color:#9d182e!important}
+.home .row{max-width:1260px}
+.absolute-footer{background:#272727!important;color:#ddd!important}
+.home .box-text{border-bottom:1px solid #ddd}
